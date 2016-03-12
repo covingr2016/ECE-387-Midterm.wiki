@@ -7,3 +7,9 @@ The project works by reading the temperature of the main tank and having the hot
 This is the proposed model for my final project. There will be an added pump and tank for the cold water. There will also be an agitator added to the main tank to aid in temperature equilibrium instead of relying on the natural convection happening. This will allow for faster response of temperature change from the sensor. There will also be an LCD screen with two push buttons. This will show the desired temperature and measured temperature of the tank. The push buttons will also allow the desired temperature to be changed right from the apparatus instead of hard-coding it.  
 
 I also hope to have this all built into a platform and hide a majority of the wires; both to protect the circuitry and to make it aesthetically appealing.  
+
+
+**Sources:**  
+http://www.instructables.com/id/Automatically-water-your-small-indoor-plant-using-/ - Feb 24, 2016  
+https://www.adafruit.com/products/381 - Mar 1, 2016  
+http://www.milesburton.com/?title=Dallas_Temperature_Control_Library - Mar 1, 2016
